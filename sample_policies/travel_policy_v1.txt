@@ -1,0 +1,17 @@
+Title: Travel Expense Policy
+Version: v1
+Status: Superseded
+Effective Date: 2024-01-15
+Access Role: Employee
+
+Section 1: Purpose
+This policy governs domestic and international business travel reimbursements for full-time employees.
+
+Section 2: Flight and Rail Bookings
+Employees must book economy class tickets at least 7 days prior to departure through the corporate travel portal.
+
+Section 3: Meal Per Diem
+Daily meal reimbursement is capped at INR 1,500 per day for domestic travel with valid GST receipts.
+
+Section 4: Claim Submission Timeline
+Claims must be submitted within 30 days of trip completion. Late claims require VP Finance sign-off.

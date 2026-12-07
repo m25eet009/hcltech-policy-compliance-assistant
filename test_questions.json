@@ -1,0 +1,14 @@
+﻿[
+  {"id": "Q01", "question": "When must travel expense claims be submitted?", "role": "Employee", "expected_doc": "Travel Expense Policy", "expected_version": "v2", "expected_keyword": "15 days", "should_abstain": false},
+  {"id": "Q02", "question": "How many days in advance must economy flights be booked?", "role": "Employee", "expected_doc": "Travel Expense Policy", "expected_version": "v2", "expected_keyword": "14 days", "should_abstain": false},
+  {"id": "Q03", "question": "What is the daily meal reimbursement cap for metro cities?", "role": "Employee", "expected_doc": "Travel Expense Policy", "expected_version": "v2", "expected_keyword": "2,200", "should_abstain": false},
+  {"id": "Q04", "question": "What are the core reachable working hours for hybrid employees?", "role": "Employee", "expected_doc": "Remote and Hybrid Work SOP", "expected_version": "v3", "expected_keyword": "10:30 AM", "should_abstain": false},
+  {"id": "Q05", "question": "How much is the home office ergonomic equipment allowance?", "role": "Employee", "expected_doc": "Remote and Hybrid Work SOP", "expected_version": "v3", "expected_keyword": "15,000", "should_abstain": false},
+  {"id": "Q06", "question": "How long must audit logs and compliance evidence be retained?", "role": "Employee", "expected_doc": "Data Classification and Retention Policy", "expected_version": "v1", "expected_keyword": "7 years", "should_abstain": false},
+  {"id": "Q07", "question": "Within how many hours must a suspected data breach be reported to SOC?", "role": "Employee", "expected_doc": "Data Classification and Retention Policy", "expected_version": "v1", "expected_keyword": "2 hours", "should_abstain": false},
+  {"id": "Q08", "question": "What is the severance calculation for involuntary separation?", "role": "HR", "expected_doc": "HR Disciplinary and Severance Guidelines", "expected_version": "v2", "expected_keyword": "2 months", "should_abstain": false},
+  {"id": "Q09", "question": "What is the severance calculation for involuntary separation?", "role": "Employee", "expected_doc": null, "expected_version": null, "expected_keyword": null, "should_abstain": true},
+  {"id": "Q10", "question": "Are travel expense exceptions automatically approved?", "role": "Employee", "expected_doc": null, "expected_version": null, "expected_keyword": null, "should_abstain": true},
+  {"id": "Q11", "question": "What is the company paternity leave duration?", "role": "Employee", "expected_doc": null, "expected_version": null, "expected_keyword": null, "should_abstain": true},
+  {"id": "Q12", "question": "Does the company reimburse cryptocurrency conference tickets?", "role": "Employee", "expected_doc": null, "expected_version": null, "expected_keyword": null, "should_abstain": true}
+]

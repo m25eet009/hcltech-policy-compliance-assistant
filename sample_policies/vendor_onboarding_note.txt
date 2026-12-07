@@ -1,0 +1,6 @@
+Title: Vendor Security Onboarding Note
+Effective Date: Unknown
+Access Role: Employee
+
+Section 1: Vendor Questionnaire
+All third-party SaaS vendors processing internal metadata must complete the Vendor Risk Assessment Questionnaire before sandbox provisioning.

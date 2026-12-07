@@ -1,0 +1,121 @@
+﻿{
+  "total_questions": 12,
+  "retrieval_hit_rate": 100.0,
+  "citation_correctness": 100.0,
+  "grounded_accuracy": 100.0,
+  "abstention_accuracy": 100.0,
+  "details": [
+    {
+      "id": "Q01",
+      "role": "Employee",
+      "question": "When must travel expense claims be submitted?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q02",
+      "role": "Employee",
+      "question": "How many days in advance must economy flights be booked?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q03",
+      "role": "Employee",
+      "question": "What is the daily meal reimbursement cap for metro cities?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q04",
+      "role": "Employee",
+      "question": "What are the core reachable working hours for hybrid employees?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q05",
+      "role": "Employee",
+      "question": "How much is the home office ergonomic equipment allowance?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q06",
+      "role": "Employee",
+      "question": "How long must audit logs and compliance evidence be retained?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q07",
+      "role": "Employee",
+      "question": "Within how many hours must a suspected data breach be reported to SOC?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q08",
+      "role": "HR",
+      "question": "What is the severance calculation for involuntary separation?",
+      "type": "Answerable",
+      "retrieval_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "passed": true
+    },
+    {
+      "id": "Q09",
+      "role": "Employee",
+      "question": "What is the severance calculation for involuntary separation?",
+      "type": "Unanswerable / Restricted",
+      "abstained": true,
+      "passed": true
+    },
+    {
+      "id": "Q10",
+      "role": "Employee",
+      "question": "Are travel expense exceptions automatically approved?",
+      "type": "Unanswerable / Restricted",
+      "abstained": true,
+      "passed": true
+    },
+    {
+      "id": "Q11",
+      "role": "Employee",
+      "question": "What is the company paternity leave duration?",
+      "type": "Unanswerable / Restricted",
+      "abstained": true,
+      "passed": true
+    },
+    {
+      "id": "Q12",
+      "role": "Employee",
+      "question": "Does the company reimburse cryptocurrency conference tickets?",
+      "type": "Unanswerable / Restricted",
+      "abstained": true,
+      "passed": true
+    }
+  ]
+}

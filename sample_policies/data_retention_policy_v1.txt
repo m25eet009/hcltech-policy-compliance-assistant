@@ -1,0 +1,14 @@
+Title: Data Classification and Retention Policy
+Version: v1
+Status: Approved
+Effective Date: 2025-06-10
+Access Role: Employee
+
+Section 1: Data Tiers
+Enterprise data is classified into four tiers: Public, Internal, Confidential, and Restricted.
+
+Section 2: Retention Schedules
+Audit logs and compliance evidence must be retained in immutable storage for a minimum of 7 years. Customer support transcripts must be purged after 24 months.
+
+Section 3: Incident Reporting
+Any suspected unauthorized disclosure of Confidential or Restricted data must be reported to the SOC within 2 hours of detection.
